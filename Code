@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qual meu Site Favoritow</title>
+</head>
+<body>
+    <h1>Sites Favoritos: Davi</h1>
+    <br>
+    <img src="https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png">
+    <br>
+    <p>https://www.wikipedia.org/</p>
+    <br>
+    <p>Wikipedia</p>
+
+    <br>
+    <img src="https://cdn.pixabay.com/photo/2016/10/22/00/15/spotify-1759471_1280.jpg">
+    <br>
+    <p>https://open.spotify.com/intl-pt</p>
+    <br>
+    <p>Spotify</p>
+
+    <br>
+    <img src="https://play-lh.googleusercontent.com/Wq15hCMPJW-eUz-c4DtnUxHkk2s-pVra14td-E4b05Eo-Cu8Koj6BqPUNULbh9HfjpkC=w240-h480-rw">
+    <br>
+    <p>https://discord.com</p>
+    <br>
+    <p>Discord</p>
+    
+    <br>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/YouTube_social_white_square_%282024%29.svg/1280px-YouTube_social_white_square_%282024%29.svg.png">
+    <br>
+    <p>https://www.youtube.com</p>
+    <br>
+    <p>YouTube</p>
+
+    <br>
+    <img src="https://yt3.googleusercontent.com/lxYO3EWE0XCiPcwcrLp8iLIpeZ9siH-iYpAzIYR5zRJRv4QIPly_yH9xqIJlTQ4VI9uYhBuWig=s900-c-k-c0x00ffffff-no-rj">
+    <br>
+    <p>https://miro.com/pt/</p>
+    <br>
+    <p>Miro</p>
+</body>
+</html>
